@@ -284,3 +284,6 @@ tags
 /.pytest_cache/
 /db.sqlite3
 /contrib/ask_my_eparse/
+
+.aider*
+logs/
